@@ -1,0 +1,29 @@
+html, body {
+  display: flex;
+  flex-direction: column;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://mega.ibxk.com.br/2021/12/21/21184550575484.jpg?ims=1280x690")
+    no-repeat center/cover;
+  color: #fff;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  margin-top: auto;
+}
+
+.card-img-top {
+  height: 550px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.navbar-brand {
+  font-size: 3rem;
+}
